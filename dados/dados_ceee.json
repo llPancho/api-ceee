@@ -11,42 +11,73 @@
     "inicio_de": null,
     "inicio_ate": null
   },
-  "gerado_em": "2026-12-30T19:13:22.904220Z",
+  "gerado_em": "2026-12-30T19:27:34.795649Z",
   "total": {
-    "ocorrencias": 330,
-    "unidades_afetadas": 11521,
-    "chi": 2050741.19,
-    "equipes_em_campo": 143,
-    "tempo_medio_minutos": 4046,
+    "ocorrencias": 2894,
+    "unidades_afetadas": 139030,
+    "chi": 15367370.12,
+    "equipes_em_campo": 341,
+    "tempo_medio_minutos": 1305,
     "estagio_maximo": "",
     "por_status": {
       "Em Execução": {
-        "ocorrencias": 66,
-        "unidades_afetadas": 754,
-        "chi": 336223.57
+        "ocorrencias": 276,
+        "unidades_afetadas": 21082,
+        "chi": 5458024.51
       },
       "Em Preparação": {
-        "ocorrencias": 264,
-        "unidades_afetadas": 10767,
-        "chi": 1714517.62
+        "ocorrencias": 2618,
+        "unidades_afetadas": 117948,
+        "chi": 9909345.61
       }
     },
     "por_tipo": {
       "Não Programada": {
-        "ocorrencias": 330,
-        "unidades_afetadas": 11521,
-        "chi": 2050741.19
+        "ocorrencias": 2894,
+        "unidades_afetadas": 139030,
+        "chi": 15367370.12
       }
     },
     "por_operation_stage": {
       "Nível 2": {
-        "ocorrencias": 330,
-        "unidades_afetadas": 11521,
-        "chi": 2050741.19
+        "ocorrencias": 2894,
+        "unidades_afetadas": 139030,
+        "chi": 15367370.12
       }
     }
   },
   "grupos": [
+    {
+      "id": 4301602,
+      "estado": "RS",
+      "municipio_ibge": 4301602,
+      "municipio_nome": "Bagé",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.4046812,
+        "lng": -54.1259828
+      },
+      "ocorrencias": 83,
+      "unidades_afetadas": 757,
+      "chi": 1897564.95,
+      "equipes_em_campo": 15,
+      "tempo_medio_minutos": 15314,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 71,
+          "unidades_afetadas": 182,
+          "chi": 1400042.48
+        },
+        "Em Execução": {
+          "ocorrencias": 12,
+          "unidades_afetadas": 575,
+          "chi": 497522.47
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
     {
       "id": 4314902,
       "estado": "RS",
@@ -54,25 +85,25 @@
       "municipio_nome": "Porto Alegre",
       "bairro": null,
       "centroide": {
-        "lat": -30.1388018,
-        "lng": -51.0923637
+        "lat": -30.1109613,
+        "lng": -51.1566965
       },
-      "ocorrencias": 51,
-      "unidades_afetadas": 457,
-      "chi": 1153943.01,
-      "equipes_em_campo": 20,
-      "tempo_medio_minutos": 22191,
+      "ocorrencias": 821,
+      "unidades_afetadas": 9891,
+      "chi": 1544228.37,
+      "equipes_em_campo": 62,
+      "tempo_medio_minutos": 1478,
       "estagio_maximo": "",
       "por_status": {
         "Em Execução": {
-          "ocorrencias": 14,
-          "unidades_afetadas": 70,
-          "chi": 19396.5
+          "ocorrencias": 51,
+          "unidades_afetadas": 1125,
+          "chi": 163468.04
         },
         "Em Preparação": {
-          "ocorrencias": 37,
-          "unidades_afetadas": 387,
-          "chi": 1134546.51
+          "ocorrencias": 770,
+          "unidades_afetadas": 8766,
+          "chi": 1380760.33
         }
       },
       "por_tipo": [],
@@ -88,22 +119,22 @@
         "lat": -30.5472404,
         "lng": -52.7001101
       },
-      "ocorrencias": 11,
-      "unidades_afetadas": 1004,
-      "chi": 108154.9,
-      "equipes_em_campo": 7,
-      "tempo_medio_minutos": 1618,
+      "ocorrencias": 25,
+      "unidades_afetadas": 10301,
+      "chi": 1421831.47,
+      "equipes_em_campo": 10,
+      "tempo_medio_minutos": 1393,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 8,
-          "unidades_afetadas": 995,
-          "chi": 90839.08
+          "ocorrencias": 19,
+          "unidades_afetadas": 2323,
+          "chi": 410496.15
         },
         "Em Execução": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 9,
-          "chi": 17315.82
+          "ocorrencias": 6,
+          "unidades_afetadas": 7978,
+          "chi": 1011335.32
         }
       },
       "por_tipo": [],
@@ -116,20 +147,25 @@
       "municipio_nome": "Camaquã",
       "bairro": null,
       "centroide": {
-        "lat": -30.8446419,
-        "lng": -52.2340051
+        "lat": -30.6770638,
+        "lng": -51.8756553
       },
-      "ocorrencias": 18,
-      "unidades_afetadas": 2297,
-      "chi": 94311.45,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 40,
+      "ocorrencias": 68,
+      "unidades_afetadas": 24209,
+      "chi": 1361895.22,
+      "equipes_em_campo": 10,
+      "tempo_medio_minutos": 295,
       "estagio_maximo": "",
       "por_status": {
+        "Em Execução": {
+          "ocorrencias": 4,
+          "unidades_afetadas": 8,
+          "chi": 14653.82
+        },
         "Em Preparação": {
-          "ocorrencias": 18,
-          "unidades_afetadas": 2297,
-          "chi": 94311.45
+          "ocorrencias": 64,
+          "unidades_afetadas": 24201,
+          "chi": 1347241.4
         }
       },
       "por_tipo": [],
@@ -145,22 +181,22 @@
         "lat": -30.0851349,
         "lng": -51.504239
       },
-      "ocorrencias": 10,
-      "unidades_afetadas": 464,
-      "chi": 70661.88,
+      "ocorrencias": 32,
+      "unidades_afetadas": 5532,
+      "chi": 1060549.54,
       "equipes_em_campo": 3,
-      "tempo_medio_minutos": 1433,
+      "tempo_medio_minutos": 510,
       "estagio_maximo": "",
       "por_status": {
         "Em Execução": {
           "ocorrencias": 2,
-          "unidades_afetadas": 5,
-          "chi": 55429.85
+          "unidades_afetadas": 53,
+          "chi": 812022.45
         },
         "Em Preparação": {
-          "ocorrencias": 8,
-          "unidades_afetadas": 459,
-          "chi": 15232.03
+          "ocorrencias": 30,
+          "unidades_afetadas": 5479,
+          "chi": 248527.09
         }
       },
       "por_tipo": [],
@@ -176,84 +212,22 @@
         "lat": -31.0654371,
         "lng": -54.3464577
       },
-      "ocorrencias": 12,
-      "unidades_afetadas": 34,
-      "chi": 65837.44,
-      "equipes_em_campo": 7,
-      "tempo_medio_minutos": 2174,
+      "ocorrencias": 69,
+      "unidades_afetadas": 337,
+      "chi": 752569.74,
+      "equipes_em_campo": 12,
+      "tempo_medio_minutos": 1142,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 9,
-          "unidades_afetadas": 26,
-          "chi": 24657.8
+          "ocorrencias": 63,
+          "unidades_afetadas": 218,
+          "chi": 192960.22
         },
         "Em Execução": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 8,
-          "chi": 41179.64
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4301602,
-      "estado": "RS",
-      "municipio_ibge": 4301602,
-      "municipio_nome": "Bagé",
-      "bairro": null,
-      "centroide": {
-        "lat": -31.2977149,
-        "lng": -54.0829758
-      },
-      "ocorrencias": 12,
-      "unidades_afetadas": 70,
-      "chi": 56355.68,
-      "equipes_em_campo": 8,
-      "tempo_medio_minutos": 789,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 7,
-          "unidades_afetadas": 10,
-          "chi": 9980.69
-        },
-        "Em Execução": {
-          "ocorrencias": 5,
-          "unidades_afetadas": 60,
-          "chi": 46374.99
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4306502,
-      "estado": "RS",
-      "municipio_ibge": 4306502,
-      "municipio_nome": "Dom Feliciano",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.7481682,
-        "lng": -52.2886209
-      },
-      "ocorrencias": 13,
-      "unidades_afetadas": 538,
-      "chi": 54339.91,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 546,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 12,
-          "unidades_afetadas": 535,
-          "chi": 49746.82
-        },
-        "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 3,
-          "chi": 4593.09
+          "ocorrencias": 6,
+          "unidades_afetadas": 119,
+          "chi": 559609.52
         }
       },
       "por_tipo": [],
@@ -269,22 +243,53 @@
         "lat": -30.13499833,
         "lng": -51.96834
       },
-      "ocorrencias": 8,
-      "unidades_afetadas": 903,
-      "chi": 46433.59,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 585,
+      "ocorrencias": 12,
+      "unidades_afetadas": 8525,
+      "chi": 681504.03,
+      "equipes_em_campo": 5,
+      "tempo_medio_minutos": 809,
       "estagio_maximo": "",
       "por_status": {
         "Em Execução": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 4,
-          "chi": 13174.67
+          "ocorrencias": 4,
+          "unidades_afetadas": 104,
+          "chi": 249720.85
         },
         "Em Preparação": {
-          "ocorrencias": 6,
-          "unidades_afetadas": 899,
-          "chi": 33258.92
+          "ocorrencias": 8,
+          "unidades_afetadas": 8421,
+          "chi": 431783.18
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4306502,
+      "estado": "RS",
+      "municipio_ibge": 4306502,
+      "municipio_nome": "Dom Feliciano",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.6380123,
+        "lng": -52.0731125
+      },
+      "ocorrencias": 20,
+      "unidades_afetadas": 5784,
+      "chi": 667825.54,
+      "equipes_em_campo": 6,
+      "tempo_medio_minutos": 789,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 3,
+          "unidades_afetadas": 28,
+          "chi": 54703.66
+        },
+        "Em Preparação": {
+          "ocorrencias": 17,
+          "unidades_afetadas": 5756,
+          "chi": 613121.88
         }
       },
       "por_tipo": [],
@@ -297,20 +302,25 @@
       "municipio_nome": "Pantano Grande",
       "bairro": null,
       "centroide": {
-        "lat": -30.2014838,
-        "lng": -52.4340468
+        "lat": -30.3308536,
+        "lng": -52.3336341
       },
-      "ocorrencias": 2,
-      "unidades_afetadas": 495,
-      "chi": 36732.06,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 169,
+      "ocorrencias": 5,
+      "unidades_afetadas": 4469,
+      "chi": 412205.77,
+      "equipes_em_campo": 2,
+      "tempo_medio_minutos": 872,
       "estagio_maximo": "",
       "por_status": {
+        "Em Execução": {
+          "ocorrencias": 1,
+          "unidades_afetadas": 3,
+          "chi": 10050.24
+        },
         "Em Preparação": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 495,
-          "chi": 36732.06
+          "ocorrencias": 4,
+          "unidades_afetadas": 4466,
+          "chi": 402155.53
         }
       },
       "por_tipo": [],
@@ -323,82 +333,25 @@
       "municipio_nome": "Canguçu",
       "bairro": null,
       "centroide": {
-        "lat": -31.0731374,
-        "lng": -52.8624009
+        "lat": -31.5206959,
+        "lng": -52.936293
       },
-      "ocorrencias": 13,
-      "unidades_afetadas": 217,
-      "chi": 31391.92,
-      "equipes_em_campo": 5,
-      "tempo_medio_minutos": 358,
+      "ocorrencias": 82,
+      "unidades_afetadas": 2486,
+      "chi": 400559.82,
+      "equipes_em_campo": 11,
+      "tempo_medio_minutos": 571,
       "estagio_maximo": "",
       "por_status": {
         "Em Execução": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 116,
-          "chi": 10579.5
-        },
-        "Em Preparação": {
-          "ocorrencias": 10,
-          "unidades_afetadas": 101,
-          "chi": 20812.42
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4304630,
-      "estado": "RS",
-      "municipio_ibge": 4304630,
-      "municipio_nome": "Capão da Canoa",
-      "bairro": null,
-      "centroide": {
-        "lat": -29.6798098,
-        "lng": -49.9790244
-      },
-      "ocorrencias": 8,
-      "unidades_afetadas": 19,
-      "chi": 27337.71,
-      "equipes_em_campo": 5,
-      "tempo_medio_minutos": 917,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
           "ocorrencias": 6,
-          "unidades_afetadas": 6,
-          "chi": 3993.11
+          "unidades_afetadas": 1281,
+          "chi": 131262.57
         },
-        "Em Execução": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 13,
-          "chi": 23344.6
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4301107,
-      "estado": "RS",
-      "municipio_ibge": 4301107,
-      "municipio_nome": "Arroio dos Ratos",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.1252181,
-        "lng": -51.7768654
-      },
-      "ocorrencias": 2,
-      "unidades_afetadas": 639,
-      "chi": 22035.86,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 36,
-      "estagio_maximo": "",
-      "por_status": {
         "Em Preparação": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 639,
-          "chi": 22035.86
+          "ocorrencias": 76,
+          "unidades_afetadas": 1205,
+          "chi": 269297.25
         }
       },
       "por_tipo": [],
@@ -411,144 +364,25 @@
       "municipio_nome": "Viamão",
       "bairro": null,
       "centroide": {
-        "lat": -30.1459591,
-        "lng": -51.0569667
+        "lat": -30.0808864,
+        "lng": -51.0225761
       },
-      "ocorrencias": 13,
-      "unidades_afetadas": 211,
-      "chi": 21391.43,
-      "equipes_em_campo": 8,
-      "tempo_medio_minutos": 872,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 9,
-          "unidades_afetadas": 164,
-          "chi": 4005.23
-        },
-        "Em Execução": {
-          "ocorrencias": 4,
-          "unidades_afetadas": 47,
-          "chi": 17386.2
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4314605,
-      "estado": "RS",
-      "municipio_ibge": 4314605,
-      "municipio_nome": "Piratini",
-      "bairro": null,
-      "centroide": {
-        "lat": -31.1872667,
-        "lng": -53.0590374
-      },
-      "ocorrencias": 11,
-      "unidades_afetadas": 58,
-      "chi": 21101.9,
-      "equipes_em_campo": 6,
-      "tempo_medio_minutos": 862,
+      "ocorrencias": 103,
+      "unidades_afetadas": 2812,
+      "chi": 376479.69,
+      "equipes_em_campo": 26,
+      "tempo_medio_minutos": 565,
       "estagio_maximo": "",
       "por_status": {
         "Em Execução": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 28,
-          "chi": 10190.66
+          "ocorrencias": 19,
+          "unidades_afetadas": 192,
+          "chi": 283260.39
         },
         "Em Preparação": {
-          "ocorrencias": 8,
-          "unidades_afetadas": 30,
-          "chi": 10911.24
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4311502,
-      "estado": "RS",
-      "municipio_ibge": 4311502,
-      "municipio_nome": "Lavras do Sul",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.8093782,
-        "lng": -54.3380127
-      },
-      "ocorrencias": 4,
-      "unidades_afetadas": 28,
-      "chi": 15003.84,
-      "equipes_em_campo": 3,
-      "tempo_medio_minutos": 729,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Execução": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 12,
-          "chi": 6958.92
-        },
-        "Em Preparação": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 16,
-          "chi": 8044.92
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4318804,
-      "estado": "RS",
-      "municipio_ibge": 4318804,
-      "municipio_nome": "São Lourenço do Sul",
-      "bairro": null,
-      "centroide": {
-        "lat": -31.2561185,
-        "lng": -52.1967075
-      },
-      "ocorrencias": 4,
-      "unidades_afetadas": 96,
-      "chi": 14958.26,
-      "equipes_em_campo": 3,
-      "tempo_medio_minutos": 141,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 57,
-          "chi": 13828.06
-        },
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 39,
-          "chi": 1130.2
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4312252,
-      "estado": "RS",
-      "municipio_ibge": 4312252,
-      "municipio_nome": "Minas do Leão",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.1331978,
-        "lng": -51.9867727
-      },
-      "ocorrencias": 2,
-      "unidades_afetadas": 354,
-      "chi": 12271.86,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 36,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 354,
-          "chi": 12271.86
+          "ocorrencias": 84,
+          "unidades_afetadas": 2620,
+          "chi": 93219.3
         }
       },
       "por_tipo": [],
@@ -564,84 +398,110 @@
         "lat": -29.917753,
         "lng": -50.0960018
       },
-      "ocorrencias": 7,
-      "unidades_afetadas": 10,
-      "chi": 12111.7,
-      "equipes_em_campo": 5,
-      "tempo_medio_minutos": 1274,
+      "ocorrencias": 61,
+      "unidades_afetadas": 229,
+      "chi": 320047.74,
+      "equipes_em_campo": 14,
+      "tempo_medio_minutos": 773,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 5,
-          "unidades_afetadas": 5,
-          "chi": 6716.57
+          "ocorrencias": 53,
+          "unidades_afetadas": 68,
+          "chi": 46658.48
         },
         "Em Execução": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 5,
-          "chi": 5395.13
+          "ocorrencias": 8,
+          "unidades_afetadas": 161,
+          "chi": 273389.26
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4314407,
+      "id": 4301107,
       "estado": "RS",
-      "municipio_ibge": 4314407,
-      "municipio_nome": "Pelotas",
+      "municipio_ibge": 4301107,
+      "municipio_nome": "Arroio dos Ratos",
       "bairro": null,
       "centroide": {
-        "lat": -31.5237769,
-        "lng": -52.5566857
+        "lat": -30.1331978,
+        "lng": -51.9867727
       },
-      "ocorrencias": 14,
-      "unidades_afetadas": 193,
-      "chi": 11818.8,
-      "equipes_em_campo": 6,
-      "tempo_medio_minutos": 261,
+      "ocorrencias": 3,
+      "unidades_afetadas": 6545,
+      "chi": 318761.32,
+      "equipes_em_campo": 0,
+      "tempo_medio_minutos": 51,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 10,
-          "unidades_afetadas": 11,
-          "chi": 2505.67
-        },
-        "Em Execução": {
-          "ocorrencias": 4,
-          "unidades_afetadas": 182,
-          "chi": 9313.13
+          "ocorrencias": 3,
+          "unidades_afetadas": 6545,
+          "chi": 318761.32
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4318408,
+      "id": 4304630,
       "estado": "RS",
-      "municipio_ibge": 4318408,
-      "municipio_nome": "São Jerônimo",
+      "municipio_ibge": 4304630,
+      "municipio_nome": "Capão da Canoa",
       "bairro": null,
       "centroide": {
-        "lat": -30.5631019,
-        "lng": -51.9199966
+        "lat": -29.7527196,
+        "lng": -50.0285577
       },
-      "ocorrencias": 15,
-      "unidades_afetadas": 329,
-      "chi": 10738.36,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 43,
+      "ocorrencias": 55,
+      "unidades_afetadas": 197,
+      "chi": 281363.05,
+      "equipes_em_campo": 17,
+      "tempo_medio_minutos": 720,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 14,
-          "unidades_afetadas": 306,
-          "chi": 8833.5
+          "ocorrencias": 46,
+          "unidades_afetadas": 59,
+          "chi": 32221.35
         },
         "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 23,
-          "chi": 1904.86
+          "ocorrencias": 9,
+          "unidades_afetadas": 138,
+          "chi": 249141.7
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4314605,
+      "estado": "RS",
+      "municipio_ibge": 4314605,
+      "municipio_nome": "Piratini",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.1872667,
+        "lng": -53.0590374
+      },
+      "ocorrencias": 60,
+      "unidades_afetadas": 752,
+      "chi": 258005.36,
+      "equipes_em_campo": 13,
+      "tempo_medio_minutos": 940,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 7,
+          "unidades_afetadas": 381,
+          "chi": 100139.47
+        },
+        "Em Preparação": {
+          "ocorrencias": 53,
+          "unidades_afetadas": 371,
+          "chi": 157865.89
         }
       },
       "por_tipo": [],
@@ -654,20 +514,263 @@
       "municipio_nome": "Tapes",
       "bairro": null,
       "centroide": {
-        "lat": -30.9158175,
-        "lng": -51.5006101
+        "lat": -30.762032,
+        "lng": -51.5879318
+      },
+      "ocorrencias": 13,
+      "unidades_afetadas": 7117,
+      "chi": 237236,
+      "equipes_em_campo": 4,
+      "tempo_medio_minutos": 360,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 2,
+          "unidades_afetadas": 8,
+          "chi": 17035.95
+        },
+        "Em Preparação": {
+          "ocorrencias": 11,
+          "unidades_afetadas": 7109,
+          "chi": 220200.05
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4300851,
+      "estado": "RS",
+      "municipio_ibge": 4300851,
+      "municipio_nome": "Arambaré",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.804045,
+        "lng": -51.6899512
       },
       "ocorrencias": 5,
-      "unidades_afetadas": 669,
-      "chi": 10647.61,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 21,
+      "unidades_afetadas": 4655,
+      "chi": 216762.93,
+      "equipes_em_campo": 1,
+      "tempo_medio_minutos": 143,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
           "ocorrencias": 5,
-          "unidades_afetadas": 669,
-          "chi": 10647.61
+          "unidades_afetadas": 4655,
+          "chi": 216762.93
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4311502,
+      "estado": "RS",
+      "municipio_ibge": 4311502,
+      "municipio_nome": "Lavras do Sul",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.8828009,
+        "lng": -53.8866111
+      },
+      "ocorrencias": 43,
+      "unidades_afetadas": 340,
+      "chi": 212703.46,
+      "equipes_em_campo": 9,
+      "tempo_medio_minutos": 1342,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 38,
+          "unidades_afetadas": 179,
+          "chi": 145615.96
+        },
+        "Em Execução": {
+          "ocorrencias": 5,
+          "unidades_afetadas": 161,
+          "chi": 67087.5
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4318804,
+      "estado": "RS",
+      "municipio_ibge": 4318804,
+      "municipio_nome": "São Lourenço do Sul",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.0038132,
+        "lng": -51.9174243
+      },
+      "ocorrencias": 46,
+      "unidades_afetadas": 1206,
+      "chi": 204318.54,
+      "equipes_em_campo": 15,
+      "tempo_medio_minutos": 296,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 11,
+          "unidades_afetadas": 618,
+          "chi": 175935.13
+        },
+        "Em Preparação": {
+          "ocorrencias": 35,
+          "unidades_afetadas": 588,
+          "chi": 28383.41
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4318408,
+      "estado": "RS",
+      "municipio_ibge": 4318408,
+      "municipio_nome": "São Jerônimo",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.515163,
+        "lng": -52.0541913
+      },
+      "ocorrencias": 49,
+      "unidades_afetadas": 3883,
+      "chi": 184711.19,
+      "equipes_em_campo": 7,
+      "tempo_medio_minutos": 205,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 2,
+          "unidades_afetadas": 277,
+          "chi": 29757.34
+        },
+        "Em Preparação": {
+          "ocorrencias": 47,
+          "unidades_afetadas": 3606,
+          "chi": 154953.85
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4314407,
+      "estado": "RS",
+      "municipio_ibge": 4314407,
+      "municipio_nome": "Pelotas",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.5972815,
+        "lng": -52.5187035
+      },
+      "ocorrencias": 136,
+      "unidades_afetadas": 2128,
+      "chi": 170367.89,
+      "equipes_em_campo": 11,
+      "tempo_medio_minutos": 314,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 10,
+          "unidades_afetadas": 1905,
+          "chi": 123460
+        },
+        "Em Preparação": {
+          "ocorrencias": 126,
+          "unidades_afetadas": 223,
+          "chi": 46907.89
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4312252,
+      "estado": "RS",
+      "municipio_ibge": 4312252,
+      "municipio_nome": "Minas do Leão",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.13519667,
+        "lng": -51.96849833
+      },
+      "ocorrencias": 5,
+      "unidades_afetadas": 3220,
+      "chi": 159476,
+      "equipes_em_campo": 2,
+      "tempo_medio_minutos": 464,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 2,
+          "unidades_afetadas": 2,
+          "chi": 2167.5
+        },
+        "Em Preparação": {
+          "ocorrencias": 3,
+          "unidades_afetadas": 3218,
+          "chi": 157308.5
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4309308,
+      "estado": "RS",
+      "municipio_ibge": 4309308,
+      "municipio_nome": "Guaíba",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.1305702,
+        "lng": -51.3384547
+      },
+      "ocorrencias": 105,
+      "unidades_afetadas": 5456,
+      "chi": 146311.84,
+      "equipes_em_campo": 2,
+      "tempo_medio_minutos": 38,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 1,
+          "unidades_afetadas": 1,
+          "chi": 1442.27
+        },
+        "Em Preparação": {
+          "ocorrencias": 104,
+          "unidades_afetadas": 5455,
+          "chi": 144869.57
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4301909,
+      "estado": "RS",
+      "municipio_ibge": 4301909,
+      "municipio_nome": "Barra do Ribeiro",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.8704996,
+        "lng": -51.8266048
+      },
+      "ocorrencias": 10,
+      "unidades_afetadas": 5928,
+      "chi": 143480.7,
+      "equipes_em_campo": 1,
+      "tempo_medio_minutos": 33,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 10,
+          "unidades_afetadas": 5928,
+          "chi": 143480.7
         }
       },
       "por_tipo": [],
@@ -680,25 +783,25 @@
       "municipio_nome": "Sentinela do Sul",
       "bairro": null,
       "centroide": {
-        "lat": -30.6114707,
-        "lng": -51.5853198
+        "lat": -30.5676257,
+        "lng": -51.5262671
       },
-      "ocorrencias": 5,
-      "unidades_afetadas": 161,
-      "chi": 10636.21,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 138,
+      "ocorrencias": 12,
+      "unidades_afetadas": 2401,
+      "chi": 134920.65,
+      "equipes_em_campo": 3,
+      "tempo_medio_minutos": 131,
       "estagio_maximo": "",
       "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 10,
+          "unidades_afetadas": 1781,
+          "chi": 49290.71
+        },
         "Em Execução": {
           "ocorrencias": 2,
-          "unidades_afetadas": 74,
-          "chi": 9164.05
-        },
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 87,
-          "chi": 1472.16
+          "unidades_afetadas": 620,
+          "chi": 85629.94
         }
       },
       "por_tipo": [],
@@ -714,69 +817,17 @@
         "lat": -30.8446419,
         "lng": -52.2340051
       },
-      "ocorrencias": 5,
-      "unidades_afetadas": 192,
-      "chi": 10355.48,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 51,
+      "ocorrencias": 12,
+      "unidades_afetadas": 1943,
+      "chi": 131673.05,
+      "equipes_em_campo": 1,
+      "tempo_medio_minutos": 57,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 5,
-          "unidades_afetadas": 192,
-          "chi": 10355.48
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4300851,
-      "estado": "RS",
-      "municipio_ibge": 4300851,
-      "municipio_nome": "Arambaré",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.8012197,
-        "lng": -51.6928098
-      },
-      "ocorrencias": 3,
-      "unidades_afetadas": 302,
-      "chi": 9867.71,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 37,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 302,
-          "chi": 9867.71
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4315602,
-      "estado": "RS",
-      "municipio_ibge": 4315602,
-      "municipio_nome": "Rio Grande",
-      "bairro": null,
-      "centroide": {
-        "lat": -32.0597471,
-        "lng": -52.1536613
-      },
-      "ocorrencias": 18,
-      "unidades_afetadas": 22,
-      "chi": 9085.72,
-      "equipes_em_campo": 6,
-      "tempo_medio_minutos": 464,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 18,
-          "unidades_afetadas": 22,
-          "chi": 9085.72
+          "ocorrencias": 12,
+          "unidades_afetadas": 1943,
+          "chi": 131673.05
         }
       },
       "por_tipo": [],
@@ -789,118 +840,25 @@
       "municipio_nome": "Cerro Grande do Sul",
       "bairro": null,
       "centroide": {
-        "lat": -30.6236854,
-        "lng": -51.705031
+        "lat": -30.6318233,
+        "lng": -51.830854
       },
-      "ocorrencias": 4,
-      "unidades_afetadas": 210,
-      "chi": 8542.57,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 479,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 1838.85
-        },
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 209,
-          "chi": 6703.72
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4311007,
-      "estado": "RS",
-      "municipio_ibge": 4311007,
-      "municipio_nome": "Jaguarão",
-      "bairro": null,
-      "centroide": {
-        "lat": -32.514185,
-        "lng": -52.9988213
-      },
-      "ocorrencias": 4,
-      "unidades_afetadas": 4,
-      "chi": 7645.85,
-      "equipes_em_campo": 3,
-      "tempo_medio_minutos": 1912,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 4171.65
-        },
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 3,
-          "chi": 3474.2
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4301636,
-      "estado": "RS",
-      "municipio_ibge": 4301636,
-      "municipio_nome": "Balneário Pinhal",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.2687781,
-        "lng": -50.2391866
-      },
-      "ocorrencias": 8,
-      "unidades_afetadas": 19,
-      "chi": 7589.96,
+      "ocorrencias": 27,
+      "unidades_afetadas": 2111,
+      "chi": 127068.49,
       "equipes_em_campo": 6,
-      "tempo_medio_minutos": 709,
+      "tempo_medio_minutos": 693,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 7,
-          "unidades_afetadas": 7,
-          "chi": 5496.32
+          "ocorrencias": 25,
+          "unidades_afetadas": 2106,
+          "chi": 110292.5
         },
-        "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 12,
-          "chi": 2093.64
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4317608,
-      "estado": "RS",
-      "municipio_ibge": 4317608,
-      "municipio_nome": "Santo Antônio da Patrulha",
-      "bairro": null,
-      "centroide": {
-        "lat": -29.7058152,
-        "lng": -50.5865355
-      },
-      "ocorrencias": 7,
-      "unidades_afetadas": 17,
-      "chi": 7465.66,
-      "equipes_em_campo": 4,
-      "tempo_medio_minutos": 567,
-      "estagio_maximo": "",
-      "por_status": {
         "Em Execução": {
           "ocorrencias": 2,
-          "unidades_afetadas": 3,
-          "chi": 4871.41
-        },
-        "Em Preparação": {
-          "ocorrencias": 5,
-          "unidades_afetadas": 14,
-          "chi": 2594.25
+          "unidades_afetadas": 5,
+          "chi": 16775.99
         }
       },
       "por_tipo": [],
@@ -913,20 +871,175 @@
       "municipio_nome": "Charqueadas",
       "bairro": null,
       "centroide": {
-        "lat": -29.9873163,
-        "lng": -51.6372986
+        "lat": -29.9596721,
+        "lng": -51.6296131
       },
-      "ocorrencias": 6,
-      "unidades_afetadas": 288,
-      "chi": 6681.48,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 45,
+      "ocorrencias": 55,
+      "unidades_afetadas": 3031,
+      "chi": 97960.41,
+      "equipes_em_campo": 3,
+      "tempo_medio_minutos": 43,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 54,
+          "unidades_afetadas": 3030,
+          "chi": 97891.54
+        },
+        "Em Execução": {
+          "ocorrencias": 1,
+          "unidades_afetadas": 1,
+          "chi": 68.87
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4318507,
+      "estado": "RS",
+      "municipio_ibge": 4318507,
+      "municipio_nome": "São José do Norte",
+      "bairro": null,
+      "centroide": {
+        "lat": -32.014298,
+        "lng": -52.0352916
+      },
+      "ocorrencias": 7,
+      "unidades_afetadas": 4206,
+      "chi": 94852.59,
+      "equipes_em_campo": 2,
+      "tempo_medio_minutos": 99,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
           "ocorrencias": 6,
-          "unidades_afetadas": 288,
-          "chi": 6681.48
+          "unidades_afetadas": 11,
+          "chi": 1178.24
+        },
+        "Em Execução": {
+          "ocorrencias": 1,
+          "unidades_afetadas": 4195,
+          "chi": 93674.35
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4320552,
+      "estado": "RS",
+      "municipio_ibge": 4320552,
+      "municipio_nome": "Sertão Santana",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.3989174,
+        "lng": -51.6458059
+      },
+      "ocorrencias": 12,
+      "unidades_afetadas": 2581,
+      "chi": 90574.77,
+      "equipes_em_campo": 3,
+      "tempo_medio_minutos": 493,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 12,
+          "unidades_afetadas": 2581,
+          "chi": 90574.77
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4300604,
+      "estado": "RS",
+      "municipio_ibge": 4300604,
+      "municipio_nome": "Alvorada",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.010523,
+        "lng": -51.0522939
+      },
+      "ocorrencias": 61,
+      "unidades_afetadas": 586,
+      "chi": 87045.38,
+      "equipes_em_campo": 15,
+      "tempo_medio_minutos": 306,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 12,
+          "unidades_afetadas": 530,
+          "chi": 74394.59
+        },
+        "Em Preparação": {
+          "ocorrencias": 49,
+          "unidades_afetadas": 56,
+          "chi": 12650.79
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4315602,
+      "estado": "RS",
+      "municipio_ibge": 4315602,
+      "municipio_nome": "Rio Grande",
+      "bairro": null,
+      "centroide": {
+        "lat": -32.1009275,
+        "lng": -52.1857755
+      },
+      "ocorrencias": 147,
+      "unidades_afetadas": 192,
+      "chi": 84410.81,
+      "equipes_em_campo": 9,
+      "tempo_medio_minutos": 488,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 6,
+          "unidades_afetadas": 6,
+          "chi": 5811.53
+        },
+        "Em Preparação": {
+          "ocorrencias": 141,
+          "unidades_afetadas": 186,
+          "chi": 78599.28
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4317608,
+      "estado": "RS",
+      "municipio_ibge": 4317608,
+      "municipio_nome": "Santo Antônio da Patrulha",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.8804376,
+        "lng": -50.5398602
+      },
+      "ocorrencias": 43,
+      "unidades_afetadas": 237,
+      "chi": 80342.48,
+      "equipes_em_campo": 11,
+      "tempo_medio_minutos": 658,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 5,
+          "unidades_afetadas": 15,
+          "chi": 19680.69
+        },
+        "Em Preparação": {
+          "ocorrencias": 38,
+          "unidades_afetadas": 222,
+          "chi": 60661.79
         }
       },
       "por_tipo": [],
@@ -939,25 +1052,330 @@
       "municipio_nome": "Herval",
       "bairro": null,
       "centroide": {
-        "lat": -32.1877778,
-        "lng": -53.6787561
+        "lat": -32.0024807,
+        "lng": -53.4655942
       },
-      "ocorrencias": 5,
-      "unidades_afetadas": 30,
-      "chi": 6270.19,
+      "ocorrencias": 10,
+      "unidades_afetadas": 403,
+      "chi": 76718.24,
       "equipes_em_campo": 3,
-      "tempo_medio_minutos": 982,
+      "tempo_medio_minutos": 1112,
       "estagio_maximo": "",
       "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 4,
-          "unidades_afetadas": 29,
-          "chi": 4882.32
+        "Em Execução": {
+          "ocorrencias": 2,
+          "unidades_afetadas": 16,
+          "chi": 24434.43
         },
+        "Em Preparação": {
+          "ocorrencias": 8,
+          "unidades_afetadas": 387,
+          "chi": 52283.81
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4301636,
+      "estado": "RS",
+      "municipio_ibge": 4301636,
+      "municipio_nome": "Balneário Pinhal",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.3024827,
+        "lng": -50.2534478
+      },
+      "ocorrencias": 52,
+      "unidades_afetadas": 237,
+      "chi": 74820.72,
+      "equipes_em_campo": 10,
+      "tempo_medio_minutos": 735,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 5,
+          "unidades_afetadas": 184,
+          "chi": 41757.35
+        },
+        "Em Preparação": {
+          "ocorrencias": 47,
+          "unidades_afetadas": 53,
+          "chi": 33063.37
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4305454,
+      "estado": "RS",
+      "municipio_ibge": 4305454,
+      "municipio_nome": "Cidreira",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.1845827,
+        "lng": -50.2065732
+      },
+      "ocorrencias": 51,
+      "unidades_afetadas": 218,
+      "chi": 66018.69,
+      "equipes_em_campo": 12,
+      "tempo_medio_minutos": 587,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 5,
+          "unidades_afetadas": 170,
+          "chi": 42678.45
+        },
+        "Em Preparação": {
+          "ocorrencias": 46,
+          "unidades_afetadas": 48,
+          "chi": 23340.24
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4313656,
+      "estado": "RS",
+      "municipio_ibge": 4313656,
+      "municipio_nome": "Palmares do Sul",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.3720499,
+        "lng": -50.2859461
+      },
+      "ocorrencias": 60,
+      "unidades_afetadas": 96,
+      "chi": 62455.16,
+      "equipes_em_campo": 11,
+      "tempo_medio_minutos": 843,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 5,
+          "unidades_afetadas": 34,
+          "chi": 17603.08
+        },
+        "Em Preparação": {
+          "ocorrencias": 55,
+          "unidades_afetadas": 62,
+          "chi": 44852.08
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4321600,
+      "estado": "RS",
+      "municipio_ibge": 4321600,
+      "municipio_nome": "Tramandaí",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.0083573,
+        "lng": -50.1425734
+      },
+      "ocorrencias": 74,
+      "unidades_afetadas": 74,
+      "chi": 57178.41,
+      "equipes_em_campo": 11,
+      "tempo_medio_minutos": 773,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 8,
+          "unidades_afetadas": 8,
+          "chi": 19554.11
+        },
+        "Em Preparação": {
+          "ocorrencias": 66,
+          "unidades_afetadas": 66,
+          "chi": 37624.3
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4300638,
+      "estado": "RS",
+      "municipio_ibge": 4300638,
+      "municipio_nome": "Amaral Ferrador",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.8841193,
+        "lng": -52.1586266
+      },
+      "ocorrencias": 6,
+      "unidades_afetadas": 581,
+      "chi": 55282.56,
+      "equipes_em_campo": 3,
+      "tempo_medio_minutos": 1095,
+      "estagio_maximo": "",
+      "por_status": {
         "Em Execução": {
           "ocorrencias": 1,
           "unidades_afetadas": 1,
-          "chi": 1387.87
+          "chi": 5819.45
+        },
+        "Em Preparação": {
+          "ocorrencias": 5,
+          "unidades_afetadas": 580,
+          "chi": 49463.11
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4311981,
+      "estado": "RS",
+      "municipio_ibge": 4311981,
+      "municipio_nome": "Mariana Pimentel",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.41343,
+        "lng": -51.5792961
+      },
+      "ocorrencias": 10,
+      "unidades_afetadas": 2122,
+      "chi": 54450.47,
+      "equipes_em_campo": 2,
+      "tempo_medio_minutos": 69,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 2,
+          "unidades_afetadas": 9,
+          "chi": 2070.75
+        },
+        "Em Preparação": {
+          "ocorrencias": 8,
+          "unidades_afetadas": 2113,
+          "chi": 52379.72
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4323804,
+      "estado": "RS",
+      "municipio_ibge": 4323804,
+      "municipio_nome": "Xangri-lá",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.8441237,
+        "lng": -50.0608211
+      },
+      "ocorrencias": 54,
+      "unidades_afetadas": 73,
+      "chi": 44036.08,
+      "equipes_em_campo": 11,
+      "tempo_medio_minutos": 681,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 49,
+          "unidades_afetadas": 55,
+          "chi": 33863.94
+        },
+        "Em Execução": {
+          "ocorrencias": 5,
+          "unidades_afetadas": 18,
+          "chi": 10172.14
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4311007,
+      "estado": "RS",
+      "municipio_ibge": 4311007,
+      "municipio_nome": "Jaguarão",
+      "bairro": null,
+      "centroide": {
+        "lat": -32.1667317,
+        "lng": -53.5948394
+      },
+      "ocorrencias": 24,
+      "unidades_afetadas": 32,
+      "chi": 41847.4,
+      "equipes_em_campo": 7,
+      "tempo_medio_minutos": 1267,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 2,
+          "unidades_afetadas": 2,
+          "chi": 9636.48
+        },
+        "Em Preparação": {
+          "ocorrencias": 22,
+          "unidades_afetadas": 30,
+          "chi": 32210.92
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4321501,
+      "estado": "RS",
+      "municipio_ibge": 4321501,
+      "municipio_nome": "Torres",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.3469274,
+        "lng": -49.7672803
+      },
+      "ocorrencias": 44,
+      "unidades_afetadas": 55,
+      "chi": 40000.49,
+      "equipes_em_campo": 9,
+      "tempo_medio_minutos": 891,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 37,
+          "unidades_afetadas": 48,
+          "chi": 27872.07
+        },
+        "Em Execução": {
+          "ocorrencias": 7,
+          "unidades_afetadas": 7,
+          "chi": 12128.42
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4321352,
+      "estado": "RS",
+      "municipio_ibge": 4321352,
+      "municipio_nome": "Tavares",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.2735482,
+        "lng": -51.0660085
+      },
+      "ocorrencias": 29,
+      "unidades_afetadas": 30,
+      "chi": 38859.39,
+      "equipes_em_campo": 3,
+      "tempo_medio_minutos": 1097,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 29,
+          "unidades_afetadas": 30,
+          "chi": 38859.39
         }
       },
       "por_tipo": [],
@@ -973,22 +1391,22 @@
         "lat": -32.6661518,
         "lng": -52.586428
       },
-      "ocorrencias": 2,
-      "unidades_afetadas": 2,
-      "chi": 6025.69,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 3012,
+      "ocorrencias": 28,
+      "unidades_afetadas": 37,
+      "chi": 32330.28,
+      "equipes_em_campo": 8,
+      "tempo_medio_minutos": 519,
       "estagio_maximo": "",
       "por_status": {
         "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 6001.32
+          "ocorrencias": 6,
+          "unidades_afetadas": 10,
+          "chi": 28099.52
         },
         "Em Preparação": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 24.37
+          "ocorrencias": 22,
+          "unidades_afetadas": 27,
+          "chi": 4230.76
         }
       },
       "por_tipo": [],
@@ -1004,183 +1422,84 @@
         "lat": -29.8928292,
         "lng": -50.2540413
       },
-      "ocorrencias": 6,
-      "unidades_afetadas": 7,
-      "chi": 5736.05,
-      "equipes_em_campo": 5,
-      "tempo_medio_minutos": 932,
+      "ocorrencias": 42,
+      "unidades_afetadas": 50,
+      "chi": 31782.52,
+      "equipes_em_campo": 12,
+      "tempo_medio_minutos": 724,
       "estagio_maximo": "",
       "por_status": {
         "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 2912.3
-        },
-        "Em Preparação": {
-          "ocorrencias": 5,
-          "unidades_afetadas": 6,
-          "chi": 2823.75
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4321600,
-      "estado": "RS",
-      "municipio_ibge": 4321600,
-      "municipio_nome": "Tramandaí",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.013156,
-        "lng": -50.153267
-      },
-      "ocorrencias": 6,
-      "unidades_afetadas": 6,
-      "chi": 4911.83,
-      "equipes_em_campo": 3,
-      "tempo_medio_minutos": 819,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 1902.67
-        },
-        "Em Preparação": {
-          "ocorrencias": 5,
-          "unidades_afetadas": 5,
-          "chi": 3009.16
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4320552,
-      "estado": "RS",
-      "municipio_ibge": 4320552,
-      "municipio_nome": "Sertão Santana",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.46217,
-        "lng": -51.6105662
-      },
-      "ocorrencias": 4,
-      "unidades_afetadas": 256,
-      "chi": 4180.89,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 206,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
           "ocorrencias": 4,
-          "unidades_afetadas": 256,
-          "chi": 4180.89
+          "unidades_afetadas": 4,
+          "chi": 8145.67
+        },
+        "Em Preparação": {
+          "ocorrencias": 38,
+          "unidades_afetadas": 46,
+          "chi": 23636.85
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4300638,
+      "id": 4301305,
       "estado": "RS",
-      "municipio_ibge": 4300638,
-      "municipio_nome": "Amaral Ferrador",
+      "municipio_ibge": 4301305,
+      "municipio_nome": "Arroio Grande",
       "bairro": null,
       "centroide": {
-        "lat": -30.8446419,
-        "lng": -52.2340051
+        "lat": -32.2893795,
+        "lng": -53.2558137
       },
-      "ocorrencias": 3,
-      "unidades_afetadas": 68,
-      "chi": 3617.1,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 51,
+      "ocorrencias": 27,
+      "unidades_afetadas": 27,
+      "chi": 31184.82,
+      "equipes_em_campo": 7,
+      "tempo_medio_minutos": 1155,
       "estagio_maximo": "",
       "por_status": {
-        "Em Preparação": {
+        "Em Execução": {
           "ocorrencias": 3,
-          "unidades_afetadas": 68,
-          "chi": 3617.1
+          "unidades_afetadas": 3,
+          "chi": 7656.37
+        },
+        "Em Preparação": {
+          "ocorrencias": 24,
+          "unidades_afetadas": 24,
+          "chi": 23528.45
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4309308,
+      "id": 4306056,
       "estado": "RS",
-      "municipio_ibge": 4309308,
-      "municipio_nome": "Guaíba",
+      "municipio_ibge": 4306056,
+      "municipio_nome": "Cristal",
       "bairro": null,
       "centroide": {
-        "lat": -30.1330816,
-        "lng": -51.3721982
+        "lat": -30.9671259,
+        "lng": -52.0190724
       },
-      "ocorrencias": 6,
-      "unidades_afetadas": 60,
-      "chi": 3218.05,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 46,
+      "ocorrencias": 29,
+      "unidades_afetadas": 242,
+      "chi": 30660.58,
+      "equipes_em_campo": 7,
+      "tempo_medio_minutos": 257,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 6,
-          "unidades_afetadas": 60,
-          "chi": 3218.05
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4321832,
-      "estado": "RS",
-      "municipio_ibge": 4321832,
-      "municipio_nome": "Três Forquilhas",
-      "bairro": null,
-      "centroide": {
-        "lat": -29.4372424,
-        "lng": -50.0602631
-      },
-      "ocorrencias": 1,
-      "unidades_afetadas": 1,
-      "chi": 3178.17,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 3178,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 3178.17
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4318507,
-      "estado": "RS",
-      "municipio_ibge": 4318507,
-      "municipio_nome": "São José do Norte",
-      "bairro": null,
-      "centroide": {
-        "lat": -31.9885842,
-        "lng": -52.0275964
-      },
-      "ocorrencias": 2,
-      "unidades_afetadas": 369,
-      "chi": 3121.39,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 69,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 369,
-          "chi": 3121.39
+          "ocorrencias": 26,
+          "unidades_afetadas": 221,
+          "chi": 18915.73
+        },
+        "Em Execução": {
+          "ocorrencias": 3,
+          "unidades_afetadas": 21,
+          "chi": 11744.85
         }
       },
       "por_tipo": [],
@@ -1196,110 +1515,441 @@
         "lat": -31.7784176,
         "lng": -52.4168591
       },
-      "ocorrencias": 4,
-      "unidades_afetadas": 12,
-      "chi": 3031.34,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 320,
+      "ocorrencias": 16,
+      "unidades_afetadas": 138,
+      "chi": 28513.11,
+      "equipes_em_campo": 4,
+      "tempo_medio_minutos": 220,
       "estagio_maximo": "",
       "por_status": {
         "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 3,
-          "chi": 2187.69
+          "ocorrencias": 2,
+          "unidades_afetadas": 30,
+          "chi": 18890.34
         },
         "Em Preparação": {
+          "ocorrencias": 14,
+          "unidades_afetadas": 108,
+          "chi": 9622.77
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4312500,
+      "estado": "RS",
+      "municipio_ibge": 4312500,
+      "municipio_nome": "Mostardas",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.096151,
+        "lng": -51.0473933
+      },
+      "ocorrencias": 25,
+      "unidades_afetadas": 27,
+      "chi": 28034.73,
+      "equipes_em_campo": 7,
+      "tempo_medio_minutos": 1109,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 20,
+          "unidades_afetadas": 22,
+          "chi": 19694.2
+        },
+        "Em Execução": {
+          "ocorrencias": 5,
+          "unidades_afetadas": 5,
+          "chi": 8340.53
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4301750,
+      "estado": "RS",
+      "municipio_ibge": 4301750,
+      "municipio_nome": "Barão do Triunfo",
+      "bairro": null,
+      "centroide": {
+        "lat": -30.4859496,
+        "lng": -51.8383677
+      },
+      "ocorrencias": 22,
+      "unidades_afetadas": 227,
+      "chi": 26354.64,
+      "equipes_em_campo": 5,
+      "tempo_medio_minutos": 536,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
           "ocorrencias": 3,
-          "unidades_afetadas": 9,
-          "chi": 843.65
+          "unidades_afetadas": 4,
+          "chi": 11935.81
+        },
+        "Em Preparação": {
+          "ocorrencias": 19,
+          "unidades_afetadas": 223,
+          "chi": 14418.83
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4305454,
+      "id": 4314506,
       "estado": "RS",
-      "municipio_ibge": 4305454,
-      "municipio_nome": "Cidreira",
+      "municipio_ibge": 4314506,
+      "municipio_nome": "Pinheiro Machado",
       "bairro": null,
       "centroide": {
-        "lat": -30.162269,
-        "lng": -50.1995652
+        "lat": -31.016185,
+        "lng": -53.4066996
       },
-      "ocorrencias": 2,
-      "unidades_afetadas": 8,
-      "chi": 2659.44,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 728,
+      "ocorrencias": 34,
+      "unidades_afetadas": 41,
+      "chi": 26183.76,
+      "equipes_em_campo": 8,
+      "tempo_medio_minutos": 744,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 1253.63
+          "ocorrencias": 30,
+          "unidades_afetadas": 36,
+          "chi": 21458.68
         },
         "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 7,
-          "chi": 1405.81
+          "ocorrencias": 4,
+          "unidades_afetadas": 5,
+          "chi": 4725.08
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4323804,
+      "id": 4301057,
       "estado": "RS",
-      "municipio_ibge": 4323804,
-      "municipio_nome": "Xangri-lá",
+      "municipio_ibge": 4301057,
+      "municipio_nome": "Arroio do Sal",
       "bairro": null,
       "centroide": {
-        "lat": -29.8204034,
-        "lng": -50.0454789
+        "lat": -29.4910983,
+        "lng": -49.8521461
+      },
+      "ocorrencias": 26,
+      "unidades_afetadas": 30,
+      "chi": 22525.62,
+      "equipes_em_campo": 8,
+      "tempo_medio_minutos": 746,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 3,
+          "unidades_afetadas": 3,
+          "chi": 4762.19
+        },
+        "Em Preparação": {
+          "ocorrencias": 23,
+          "unidades_afetadas": 27,
+          "chi": 17763.43
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4321832,
+      "estado": "RS",
+      "municipio_ibge": 4321832,
+      "municipio_nome": "Três Forquilhas",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.5174713,
+        "lng": -50.0695923
+      },
+      "ocorrencias": 7,
+      "unidades_afetadas": 14,
+      "chi": 18802.95,
+      "equipes_em_campo": 4,
+      "tempo_medio_minutos": 1394,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 6,
+          "unidades_afetadas": 8,
+          "chi": 15612.15
+        },
+        "Em Execução": {
+          "ocorrencias": 1,
+          "unidades_afetadas": 6,
+          "chi": 3190.8
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4321436,
+      "estado": "RS",
+      "municipio_ibge": 4321436,
+      "municipio_nome": "Terra de Areia",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.6103386,
+        "lng": -49.9313644
+      },
+      "ocorrencias": 14,
+      "unidades_afetadas": 19,
+      "chi": 17842.57,
+      "equipes_em_campo": 9,
+      "tempo_medio_minutos": 1247,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 6,
+          "unidades_afetadas": 11,
+          "chi": 9698.36
+        },
+        "Em Preparação": {
+          "ocorrencias": 8,
+          "unidades_afetadas": 8,
+          "chi": 8144.21
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4311775,
+      "estado": "RS",
+      "municipio_ibge": 4311775,
+      "municipio_nome": "Maquiné",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.71181897,
+        "lng": -50.07847954
+      },
+      "ocorrencias": 14,
+      "unidades_afetadas": 28,
+      "chi": 16505.19,
+      "equipes_em_campo": 5,
+      "tempo_medio_minutos": 651,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 12,
+          "unidades_afetadas": 13,
+          "chi": 10043.04
+        },
+        "Em Execução": {
+          "ocorrencias": 2,
+          "unidades_afetadas": 15,
+          "chi": 6462.15
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4314175,
+      "estado": "RS",
+      "municipio_ibge": 4314175,
+      "municipio_nome": "Pedras Altas",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.9616145,
+        "lng": -53.9136097
+      },
+      "ocorrencias": 13,
+      "unidades_afetadas": 13,
+      "chi": 13578.41,
+      "equipes_em_campo": 6,
+      "tempo_medio_minutos": 1045,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 3,
+          "unidades_afetadas": 3,
+          "chi": 3735.43
+        },
+        "Em Preparação": {
+          "ocorrencias": 10,
+          "unidades_afetadas": 10,
+          "chi": 9842.98
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4312450,
+      "estado": "RS",
+      "municipio_ibge": 4312450,
+      "municipio_nome": "Morro Redondo",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.6429813,
+        "lng": -52.6833342
+      },
+      "ocorrencias": 21,
+      "unidades_afetadas": 42,
+      "chi": 12077.25,
+      "equipes_em_campo": 4,
+      "tempo_medio_minutos": 236,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 21,
+          "unidades_afetadas": 42,
+          "chi": 12077.25
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4304713,
+      "estado": "RS",
+      "municipio_ibge": 4304713,
+      "municipio_nome": "Caraá",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.8120827,
+        "lng": -50.3227087
+      },
+      "ocorrencias": 19,
+      "unidades_afetadas": 30,
+      "chi": 9655.77,
+      "equipes_em_campo": 8,
+      "tempo_medio_minutos": 325,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 2,
+          "unidades_afetadas": 2,
+          "chi": 2511.74
+        },
+        "Em Preparação": {
+          "ocorrencias": 17,
+          "unidades_afetadas": 28,
+          "chi": 7144.03
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4310652,
+      "estado": "RS",
+      "municipio_ibge": 4310652,
+      "municipio_nome": "Itati",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.4312085,
+        "lng": -50.1555889
       },
       "ocorrencias": 3,
       "unidades_afetadas": 3,
-      "chi": 2376.28,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 792,
+      "chi": 7871.87,
+      "equipes_em_campo": 2,
+      "tempo_medio_minutos": 2624,
       "estagio_maximo": "",
       "por_status": {
+        "Em Execução": {
+          "ocorrencias": 2,
+          "unidades_afetadas": 2,
+          "chi": 7836.24
+        },
         "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 3,
-          "chi": 2376.28
+          "ocorrencias": 1,
+          "unidades_afetadas": 1,
+          "chi": 35.63
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4313656,
+      "id": 4309654,
       "estado": "RS",
-      "municipio_ibge": 4313656,
-      "municipio_nome": "Palmares do Sul",
+      "municipio_ibge": 4309654,
+      "municipio_nome": "Hulha Negra",
       "bairro": null,
       "centroide": {
-        "lat": -30.3523395,
-        "lng": -50.2773129
+        "lat": -31.3252027,
+        "lng": -53.8683823
       },
-      "ocorrencias": 3,
-      "unidades_afetadas": 5,
-      "chi": 2368.85,
+      "ocorrencias": 7,
+      "unidades_afetadas": 8,
+      "chi": 7016.88,
       "equipes_em_campo": 3,
-      "tempo_medio_minutos": 574,
+      "tempo_medio_minutos": 818,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Execução": {
+          "ocorrencias": 4,
+          "unidades_afetadas": 5,
+          "chi": 6005.03
+        },
+        "Em Preparação": {
+          "ocorrencias": 3,
+          "unidades_afetadas": 3,
+          "chi": 1011.85
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4305124,
+      "estado": "RS",
+      "municipio_ibge": 4305124,
+      "municipio_nome": "Cerrito",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.6116789,
+        "lng": -52.8054077
+      },
+      "ocorrencias": 15,
+      "unidades_afetadas": 17,
+      "chi": 6533.53,
+      "equipes_em_campo": 5,
+      "tempo_medio_minutos": 350,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 2,
-          "chi": 1398.14
-        },
-        "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 3,
-          "chi": 970.71
+          "ocorrencias": 15,
+          "unidades_afetadas": 17,
+          "chi": 6533.53
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4304358,
+      "estado": "RS",
+      "municipio_ibge": 4304358,
+      "municipio_nome": "Candiota",
+      "bairro": null,
+      "centroide": {
+        "lat": -31.4375848,
+        "lng": -53.6456098
+      },
+      "ocorrencias": 6,
+      "unidades_afetadas": 10,
+      "chi": 5887.32,
+      "equipes_em_campo": 3,
+      "tempo_medio_minutos": 449,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 6,
+          "unidades_afetadas": 10,
+          "chi": 5887.32
         }
       },
       "por_tipo": [],
@@ -1315,365 +1965,74 @@
         "lat": -31.9783082,
         "lng": -52.9934824
       },
-      "ocorrencias": 3,
-      "unidades_afetadas": 4,
-      "chi": 2098.13,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 684,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 4,
-          "chi": 2098.13
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4321352,
-      "estado": "RS",
-      "municipio_ibge": 4321352,
-      "municipio_nome": "Tavares",
-      "bairro": null,
-      "centroide": {
-        "lat": -31.2860408,
-        "lng": -51.0983052
-      },
-      "ocorrencias": 3,
-      "unidades_afetadas": 3,
-      "chi": 2057.08,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 686,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 3,
-          "chi": 2057.08
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4301909,
-      "estado": "RS",
-      "municipio_ibge": 4301909,
-      "municipio_nome": "Barra do Ribeiro",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.4460887,
-        "lng": -51.4921008
-      },
-      "ocorrencias": 3,
-      "unidades_afetadas": 157,
-      "chi": 2010.43,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 15,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 157,
-          "chi": 2010.43
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4321436,
-      "estado": "RS",
-      "municipio_ibge": 4321436,
-      "municipio_nome": "Terra de Areia",
-      "bairro": null,
-      "centroide": {
-        "lat": -29.5738873,
-        "lng": -50.0635532
-      },
-      "ocorrencias": 1,
-      "unidades_afetadas": 1,
-      "chi": 1905.87,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 1906,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 1905.87
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4321501,
-      "estado": "RS",
-      "municipio_ibge": 4321501,
-      "municipio_nome": "Torres",
-      "bairro": null,
-      "centroide": {
-        "lat": -29.4036696,
-        "lng": -49.7803949
-      },
-      "ocorrencias": 4,
-      "unidades_afetadas": 4,
-      "chi": 1824.93,
+      "ocorrencias": 7,
+      "unidades_afetadas": 20,
+      "chi": 5393.7,
       "equipes_em_campo": 3,
-      "tempo_medio_minutos": 456,
+      "tempo_medio_minutos": 550,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 7,
+          "unidades_afetadas": 20,
+          "chi": 5393.7
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4304671,
+      "estado": "RS",
+      "municipio_ibge": 4304671,
+      "municipio_nome": "Capivari do Sul",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.8929397,
+        "lng": -50.272644
+      },
+      "ocorrencias": 4,
+      "unidades_afetadas": 9,
+      "chi": 4776.53,
+      "equipes_em_campo": 3,
+      "tempo_medio_minutos": 772,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 3,
+          "unidades_afetadas": 3,
+          "chi": 2749.91
+        },
+        "Em Execução": {
+          "ocorrencias": 1,
+          "unidades_afetadas": 6,
+          "chi": 2026.62
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4321667,
+      "estado": "RS",
+      "municipio_ibge": 4321667,
+      "municipio_nome": "Três Cachoeiras",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.4478125,
+        "lng": -49.9156209
+      },
+      "ocorrencias": 4,
+      "unidades_afetadas": 4,
+      "chi": 3521.08,
+      "equipes_em_campo": 2,
+      "tempo_medio_minutos": 880,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
           "ocorrencias": 4,
           "unidades_afetadas": 4,
-          "chi": 1824.93
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4314506,
-      "estado": "RS",
-      "municipio_ibge": 4314506,
-      "municipio_nome": "Pinheiro Machado",
-      "bairro": null,
-      "centroide": {
-        "lat": -31.136035,
-        "lng": -53.3967601
-      },
-      "ocorrencias": 3,
-      "unidades_afetadas": 3,
-      "chi": 1823.35,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 608,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 3,
-          "chi": 1823.35
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4306056,
-      "estado": "RS",
-      "municipio_ibge": 4306056,
-      "municipio_nome": "Cristal",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.9560392,
-        "lng": -52.2903115
-      },
-      "ocorrencias": 5,
-      "unidades_afetadas": 18,
-      "chi": 1679.38,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 130,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 5,
-          "unidades_afetadas": 18,
-          "chi": 1679.38
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4304358,
-      "estado": "RS",
-      "municipio_ibge": 4304358,
-      "municipio_nome": "Candiota",
-      "bairro": null,
-      "centroide": {
-        "lat": -31.5798086,
-        "lng": -53.6852146
-      },
-      "ocorrencias": 1,
-      "unidades_afetadas": 2,
-      "chi": 1569.3,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 785,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 2,
-          "chi": 1569.3
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4314175,
-      "estado": "RS",
-      "municipio_ibge": 4314175,
-      "municipio_nome": "Pedras Altas",
-      "bairro": null,
-      "centroide": {
-        "lat": -32.0570394,
-        "lng": -53.7574356
-      },
-      "ocorrencias": 1,
-      "unidades_afetadas": 1,
-      "chi": 1463.9,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 1464,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 1463.9
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4311981,
-      "estado": "RS",
-      "municipio_ibge": 4311981,
-      "municipio_nome": "Mariana Pimentel",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.1946458,
-        "lng": -51.4437482
-      },
-      "ocorrencias": 4,
-      "unidades_afetadas": 141,
-      "chi": 1446.81,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 12,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 4,
-          "unidades_afetadas": 141,
-          "chi": 1446.81
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4311775,
-      "estado": "RS",
-      "municipio_ibge": 4311775,
-      "municipio_nome": "Maquiné",
-      "bairro": null,
-      "centroide": {
-        "lat": -29.623331,
-        "lng": -50.2394932
-      },
-      "ocorrencias": 3,
-      "unidades_afetadas": 3,
-      "chi": 1281.55,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 427,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Execução": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 452.45
-        },
-        "Em Preparação": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 2,
-          "chi": 829.1
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4312450,
-      "estado": "RS",
-      "municipio_ibge": 4312450,
-      "municipio_nome": "Morro Redondo",
-      "bairro": null,
-      "centroide": {
-        "lat": -31.6345633,
-        "lng": -52.5826986
-      },
-      "ocorrencias": 3,
-      "unidades_afetadas": 5,
-      "chi": 1116.17,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 152,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 5,
-          "chi": 1116.17
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4304713,
-      "estado": "RS",
-      "municipio_ibge": 4304713,
-      "municipio_nome": "Caraá",
-      "bairro": null,
-      "centroide": {
-        "lat": -29.7588201,
-        "lng": -50.4348912
-      },
-      "ocorrencias": 1,
-      "unidades_afetadas": 2,
-      "chi": 1062.6,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 531,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 2,
-          "chi": 1062.6
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4300604,
-      "estado": "RS",
-      "municipio_ibge": 4300604,
-      "municipio_nome": "Alvorada",
-      "bairro": null,
-      "centroide": {
-        "lat": -29.9852848,
-        "lng": -51.0587182
-      },
-      "ocorrencias": 6,
-      "unidades_afetadas": 6,
-      "chi": 911.66,
-      "equipes_em_campo": 5,
-      "tempo_medio_minutos": 152,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Execução": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 3,
-          "chi": 497.53
-        },
-        "Em Preparação": {
-          "ocorrencias": 3,
-          "unidades_afetadas": 3,
-          "chi": 414.13
+          "chi": 3521.08
         }
       },
       "por_tipo": [],
@@ -1689,69 +2048,48 @@
         "lat": -29.376471,
         "lng": -49.8665884
       },
-      "ocorrencias": 2,
-      "unidades_afetadas": 20,
-      "chi": 808.69,
+      "ocorrencias": 3,
+      "unidades_afetadas": 7,
+      "chi": 3234.62,
       "equipes_em_campo": 1,
-      "tempo_medio_minutos": 317,
+      "tempo_medio_minutos": 227,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 20,
-          "chi": 808.69
+          "ocorrencias": 3,
+          "unidades_afetadas": 7,
+          "chi": 3234.62
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4301057,
+      "id": 4301073,
       "estado": "RS",
-      "municipio_ibge": 4301057,
-      "municipio_nome": "Arroio do Sal",
+      "municipio_ibge": 4301073,
+      "municipio_nome": "Arroio do Padre",
       "bairro": null,
       "centroide": {
-        "lat": -29.5735714,
-        "lng": -49.902737
+        "lat": -31.4743719,
+        "lng": -52.3686824
       },
-      "ocorrencias": 2,
-      "unidades_afetadas": 2,
-      "chi": 585.2,
-      "equipes_em_campo": 2,
-      "tempo_medio_minutos": 292,
+      "ocorrencias": 5,
+      "unidades_afetadas": 5,
+      "chi": 3068.78,
+      "equipes_em_campo": 1,
+      "tempo_medio_minutos": 614,
       "estagio_maximo": "",
       "por_status": {
+        "Em Execução": {
+          "ocorrencias": 1,
+          "unidades_afetadas": 1,
+          "chi": 1907.55
+        },
         "Em Preparação": {
-          "ocorrencias": 2,
-          "unidades_afetadas": 2,
-          "chi": 585.2
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4301750,
-      "estado": "RS",
-      "municipio_ibge": 4301750,
-      "municipio_nome": "Barão do Triunfo",
-      "bairro": null,
-      "centroide": {
-        "lat": -30.4946144,
-        "lng": -51.8558556
-      },
-      "ocorrencias": 6,
-      "unidades_afetadas": 17,
-      "chi": 445.65,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 30,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 6,
-          "unidades_afetadas": 17,
-          "chi": 445.65
+          "ocorrencias": 4,
+          "unidades_afetadas": 4,
+          "chi": 1161.23
         }
       },
       "por_tipo": [],
@@ -1764,98 +2102,103 @@
       "municipio_nome": "Turuçu",
       "bairro": null,
       "centroide": {
-        "lat": -31.4765024,
-        "lng": -52.127789
+        "lat": -31.53802857,
+        "lng": -52.1285083
       },
-      "ocorrencias": 1,
-      "unidades_afetadas": 2,
-      "chi": 341.36,
-      "equipes_em_campo": 1,
-      "tempo_medio_minutos": 171,
+      "ocorrencias": 3,
+      "unidades_afetadas": 9,
+      "chi": 1807.68,
+      "equipes_em_campo": 2,
+      "tempo_medio_minutos": 233,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
-          "ocorrencias": 1,
+          "ocorrencias": 2,
           "unidades_afetadas": 2,
-          "chi": 341.36
+          "chi": 513.52
+        },
+        "Em Execução": {
+          "ocorrencias": 1,
+          "unidades_afetadas": 7,
+          "chi": 1294.16
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4301305,
+      "id": 4311734,
       "estado": "RS",
-      "municipio_ibge": 4301305,
-      "municipio_nome": "Arroio Grande",
+      "municipio_ibge": 4311734,
+      "municipio_nome": "Mampituba",
       "bairro": null,
       "centroide": {
-        "lat": -32.17906,
-        "lng": -53.0888
+        "lat": -29.2725612,
+        "lng": -49.9979433
+      },
+      "ocorrencias": 3,
+      "unidades_afetadas": 3,
+      "chi": 653.2,
+      "equipes_em_campo": 2,
+      "tempo_medio_minutos": 218,
+      "estagio_maximo": "",
+      "por_status": {
+        "Em Preparação": {
+          "ocorrencias": 3,
+          "unidades_afetadas": 3,
+          "chi": 653.2
+        }
+      },
+      "por_tipo": [],
+      "por_operation_stage": []
+    },
+    {
+      "id": 4312443,
+      "estado": "RS",
+      "municipio_ibge": 4312443,
+      "municipio_nome": "Morrinhos do Sul",
+      "bairro": null,
+      "centroide": {
+        "lat": -29.3906821,
+        "lng": -49.9604443
       },
       "ocorrencias": 1,
       "unidades_afetadas": 1,
-      "chi": 140.48,
+      "chi": 204.75,
       "equipes_em_campo": 1,
-      "tempo_medio_minutos": 140,
+      "tempo_medio_minutos": 205,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
           "ocorrencias": 1,
           "unidades_afetadas": 1,
-          "chi": 140.48
+          "chi": 204.75
         }
       },
       "por_tipo": [],
       "por_operation_stage": []
     },
     {
-      "id": 4305124,
+      "id": 4305439,
       "estado": "RS",
-      "municipio_ibge": 4305124,
-      "municipio_nome": "Cerrito",
+      "municipio_ibge": 4305439,
+      "municipio_nome": "Chuí",
       "bairro": null,
       "centroide": {
-        "lat": -31.6459929,
-        "lng": -52.8494529
+        "lat": -33.6906482,
+        "lng": -53.4504723
       },
       "ocorrencias": 1,
       "unidades_afetadas": 1,
-      "chi": 12.17,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 12,
+      "chi": 91.58,
+      "equipes_em_campo": 1,
+      "tempo_medio_minutos": 92,
       "estagio_maximo": "",
       "por_status": {
         "Em Preparação": {
           "ocorrencias": 1,
           "unidades_afetadas": 1,
-          "chi": 12.17
-        }
-      },
-      "por_tipo": [],
-      "por_operation_stage": []
-    },
-    {
-      "id": 4321667,
-      "estado": "RS",
-      "municipio_ibge": 4321667,
-      "municipio_nome": "Três Cachoeiras",
-      "bairro": null,
-      "centroide": {
-        "lat": -29.404665,
-        "lng": -49.86325667
-      },
-      "ocorrencias": 1,
-      "unidades_afetadas": 1,
-      "chi": 11.4,
-      "equipes_em_campo": 0,
-      "tempo_medio_minutos": 10,
-      "estagio_maximo": "",
-      "por_status": {
-        "Em Preparação": {
-          "ocorrencias": 1,
-          "unidades_afetadas": 1,
-          "chi": 11.4
+          "chi": 91.58
         }
       },
       "por_tipo": [],
